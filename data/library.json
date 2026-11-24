@@ -837,6 +837,22 @@
       },
       "enteredAt": "2026-11-17T22:00:50.167Z",
       "updatedAt": "2026-11-17T22:00:50.167Z"
+    },
+    {
+      "id": "a62d5f59-da5b-4edb-a87b-d7933ae5e28d",
+      "name": "BSO (L-Buthionine Sulfoximine)",
+      "category": "Chemicals",
+      "gone": false,
+      "values": {
+        "catalogNumber": "5.08228.0001",
+        "lotNumber": "4437792",
+        "vendor": "Sigma-Aldrich",
+        "source": "Vu's order",
+        "storage": "Vu's 4° fridge",
+        "received_yymmddyy": "261124"
+      },
+      "enteredAt": "2026-11-24T20:18:45.238Z",
+      "updatedAt": "2026-11-24T20:18:45.238Z"
     }
   ],
   "checkouts": [

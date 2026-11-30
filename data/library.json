@@ -871,6 +871,24 @@
       },
       "enteredAt": "2026-11-30T16:12:34.592Z",
       "updatedAt": "2026-11-30T16:12:34.592Z"
+    },
+    {
+      "id": "f1a6c35d-b3a3-41f3-ae1f-0cce8598ad08",
+      "name": "CellTrace Violet Cell Proliferation Kit",
+      "category": "Fluorescent probe",
+      "gone": false,
+      "values": {
+        "stockConcentration": "1000X",
+        "workingConcentration": "1X",
+        "catalogNumber": "C34571",
+        "lotNumber": "3375881",
+        "vendor": "Thermo Fisher",
+        "storage": "Vu's box, -20° freezer",
+        "received_yymmddyy": "261125",
+        "link": "https://www.thermofisher.com/order/catalog/product/C34571?SID=srch-hj-C34571"
+      },
+      "enteredAt": "2026-11-30T16:15:17.334Z",
+      "updatedAt": "2026-11-30T16:15:17.334Z"
     }
   ],
   "checkouts": [

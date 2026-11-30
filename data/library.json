@@ -853,6 +853,24 @@
       },
       "enteredAt": "2026-11-24T20:18:45.238Z",
       "updatedAt": "2026-11-24T20:18:45.238Z"
+    },
+    {
+      "id": "f84d8e13-cf23-4acc-8337-5686927266db",
+      "name": "SYTOX Red dead cell stain",
+      "category": "Fluorescent probe",
+      "gone": false,
+      "values": {
+        "stockConcentration": "5 uM",
+        "workingConcentration": "5 nM (1:1000)",
+        "catalogNumber": "S34859",
+        "lotNumber": "3499436",
+        "vendor": "Thermo Fisher",
+        "storage": "Vu's box, -20° freezer",
+        "received_yymmddyy": "261125",
+        "link": "https://www.thermofisher.com/order/catalog/product/S34859?ef_id=Cj0KCQiA2rTYBhDKARIsAG12Ual_eFDatkzJF5FlW-iZp41imA67WEOoteOuEQEb1O4uOy-ecp0e30waAks0EALw_wcB:G:s&s_kwcid=AL!3652!3!781290948944!e!!g!!sytox%20red%20dead%20cell%20stain!22979289097!185021585499&cid=bid_pca_frg_r01_co_cp1359_pjt0000_bid00000_0se_gaw_bt_pur_con&gad_source=1&gad_campaignid=22979289097&gbraid=0AAAAADxi_GQmdKrVedBl_nI6QmY0ytf5j&gclid=Cj0KCQiA2rTYBhDKARIsAG12Ual_eFDatkzJF5FlW-iZp41imA67WEOoteOuEQEb1O4uOy-ecp0e30waAks0EALw_wcB"
+      },
+      "enteredAt": "2026-11-30T16:12:34.592Z",
+      "updatedAt": "2026-11-30T16:12:34.592Z"
     }
   ],
   "checkouts": [

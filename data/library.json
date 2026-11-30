@@ -848,11 +848,15 @@
         "lotNumber": "4437792",
         "vendor": "Sigma-Aldrich",
         "source": "Vu's order",
-        "storage": "Vu's 4° fridge",
-        "received_yymmddyy": "261124"
+        "storage": "Vu's box 3, -80 freezer",
+        "received_yymmddyy": "261124",
+        "reconstitution": "water: 4.5 mL/100 mg",
+        "stockConcentration": "100 mM in Water",
+        "workingConcentration": "100 uM",
+        "link": "https://www.sigmaaldrich.com/US/en/product/mm/508228"
       },
       "enteredAt": "2026-11-24T20:18:45.238Z",
-      "updatedAt": "2026-11-24T20:18:45.238Z"
+      "updatedAt": "2026-11-30T22:11:45.989Z"
     },
     {
       "id": "f84d8e13-cf23-4acc-8337-5686927266db",

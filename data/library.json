@@ -878,8 +878,8 @@
       "category": "Fluorescent probe",
       "gone": false,
       "values": {
-        "stockConcentration": "1000X",
-        "workingConcentration": "1X",
+        "stockConcentration": "1000X (5 mM)",
+        "workingConcentration": "1X (5 uM) in DMSO",
         "catalogNumber": "C34571",
         "lotNumber": "3375881",
         "vendor": "Thermo Fisher",
@@ -888,7 +888,7 @@
         "link": "https://www.thermofisher.com/order/catalog/product/C34571?SID=srch-hj-C34571"
       },
       "enteredAt": "2026-11-30T16:15:17.334Z",
-      "updatedAt": "2026-11-30T16:15:17.334Z"
+      "updatedAt": "2026-11-30T16:17:01.616Z"
     }
   ],
   "checkouts": [

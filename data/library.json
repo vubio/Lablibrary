@@ -889,6 +889,21 @@
       },
       "enteredAt": "2026-11-30T16:15:17.334Z",
       "updatedAt": "2026-11-30T16:17:01.616Z"
+    },
+    {
+      "id": "0156b4b9-c9fa-45e7-a76f-2c69a18f7528",
+      "name": "Ferrostatin-1",
+      "category": "Chemicals",
+      "gone": false,
+      "values": {
+        "catalogNumber": "SML0583-5MG",
+        "vendor": "Sigma-Aldrich",
+        "source": "Vu's order",
+        "storage": "Vu's 4° fridge (powder)",
+        "link": "https://www.sigmaaldrich.com/US/en/product/sigma/sml0583?srsltid=AY6E9600WoXIV0Mnli_M58YxRzqgkky97QGpCXGbMudlHfF1SuSmRX_l"
+      },
+      "enteredAt": "2026-11-30T16:31:26.892Z",
+      "updatedAt": "2026-11-30T16:31:26.892Z"
     }
   ],
   "checkouts": [

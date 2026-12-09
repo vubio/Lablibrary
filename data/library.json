@@ -927,6 +927,19 @@
       },
       "enteredAt": "2026-12-09T20:40:46.119Z",
       "updatedAt": "2026-12-09T20:40:46.119Z"
+    },
+    {
+      "id": "16528765-ce93-48f0-b88f-c071417611fb",
+      "name": "CellTrace™ CFSE Cell Proliferation Kit, for flow cytometry",
+      "category": "Fluorescent probe",
+      "gone": false,
+      "values": {
+        "catalogNumber": "C34554",
+        "vendor": "Thermo Fisher",
+        "link": "https://www.thermofisher.com/order/catalog/product/C34570"
+      },
+      "enteredAt": "2026-12-09T20:42:29.113Z",
+      "updatedAt": "2026-12-09T20:42:29.113Z"
     }
   ],
   "checkouts": [

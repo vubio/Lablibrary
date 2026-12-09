@@ -913,6 +913,20 @@
       },
       "enteredAt": "2026-11-30T16:31:26.892Z",
       "updatedAt": "2026-11-30T21:40:35.611Z"
+    },
+    {
+      "id": "585d0031-af97-428c-a623-fe685ca8efec",
+      "name": "Image-iT DEAD Green Viability Stain",
+      "category": "Fluorescent probe",
+      "gone": false,
+      "values": {
+        "stockConcentration": "1 mM solution in  DMSO",
+        "catalogNumber": "I10291",
+        "vendor": "Thermo Fisher",
+        "link": "https://www.thermofisher.com/order/catalog/product/I10291"
+      },
+      "enteredAt": "2026-12-09T20:40:46.119Z",
+      "updatedAt": "2026-12-09T20:40:46.119Z"
     }
   ],
   "checkouts": [

@@ -940,6 +940,21 @@
       },
       "enteredAt": "2026-12-09T20:42:29.113Z",
       "updatedAt": "2026-12-09T20:42:29.113Z"
+    },
+    {
+      "id": "7637f172-6bb1-4d44-93eb-ec698cca28eb",
+      "name": "Alexa Fluor Plus 647 Phalloidin",
+      "category": "Fluorescent probe",
+      "gone": false,
+      "values": {
+        "vendor": "Thermo",
+        "stockConcentration": "400X in DMSO",
+        "catalogNumber": "A30107",
+        "source": "Vu's order",
+        "link": "https://www.thermofisher.com/order/catalog/product/A30107"
+      },
+      "enteredAt": "2026-12-10T21:44:51.255Z",
+      "updatedAt": "2026-12-10T21:44:51.255Z"
     }
   ],
   "checkouts": [

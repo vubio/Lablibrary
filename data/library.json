@@ -965,10 +965,11 @@
         "stockConcentration": "1000X in DMSO",
         "catalogNumber": "H34476",
         "vendor": "Thermo Fisher",
-        "storage": "Yaqin's box, L5.226A -20 freezer"
+        "storage": "Yaqin's box, L5.226A -20 freezer",
+        "link": "https://www.thermofisher.com/order/catalog/product/H34476"
       },
       "enteredAt": "2026-12-10T22:43:46.469Z",
-      "updatedAt": "2026-12-10T22:43:46.469Z"
+      "updatedAt": "2026-12-10T22:44:23.284Z"
     }
   ],
   "checkouts": [

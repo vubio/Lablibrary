@@ -955,6 +955,20 @@
       },
       "enteredAt": "2026-12-10T21:44:51.255Z",
       "updatedAt": "2026-12-10T21:44:51.255Z"
+    },
+    {
+      "id": "e644bad6-e124-4b85-b484-f3326361060f",
+      "name": "HCS LipidTOX™ Red Neutral Lipid Stain",
+      "category": "Fluorescent probe",
+      "gone": false,
+      "values": {
+        "stockConcentration": "1000X in DMSO",
+        "catalogNumber": "H34476",
+        "vendor": "Thermo Fisher",
+        "storage": "Yaqin's box, L5.226A -20 freezer"
+      },
+      "enteredAt": "2026-12-10T22:43:46.469Z",
+      "updatedAt": "2026-12-10T22:43:46.469Z"
     }
   ],
   "checkouts": [

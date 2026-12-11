@@ -119,6 +119,10 @@
     {
       "id": "insert",
       "label": "Insert"
+    },
+    {
+      "id": "quantity",
+      "label": "Quantity"
     }
   ],
   "items": [

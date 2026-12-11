@@ -945,10 +945,17 @@
       "values": {
         "catalogNumber": "C34554",
         "vendor": "Thermo Fisher",
-        "link": "https://www.thermofisher.com/order/catalog/product/C34570"
+        "link": "https://www.thermofisher.com/order/catalog/product/C34570",
+        "source": "Vu's order",
+        "storage": "Original packet, -20° freezer",
+        "stockConcentration": "5 mM by adding 18 uL DMSO to each vial",
+        "lotNumber": "3417114",
+        "workingConcentration": "5 uM",
+        "received_yymmddyy": "261211",
+        "quantity": "10 vials"
       },
       "enteredAt": "2026-12-09T20:42:29.113Z",
-      "updatedAt": "2026-12-09T20:42:29.113Z"
+      "updatedAt": "2026-12-11T21:56:36.078Z"
     },
     {
       "id": "7637f172-6bb1-4d44-93eb-ec698cca28eb",

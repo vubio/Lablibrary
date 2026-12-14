@@ -17,6 +17,7 @@ A browser-based research inventory and experiment checkout at **https://vubio.gi
 - Rename any custom database column by clicking the small pencil next to its heading. Only the display label changes: the underlying stable ID, all existing values, checkouts, and category-specific ordering remain intact. Concurrent conflicting renames are detected during GitHub sync.
 - Category-grouped lab-note tables, per-category remembered column choices, drag-to-order rows/tables, and smaller (9 pt) rich-text clipboard tables for OneNote.
 - CSV/TSV import, CSV export, and complete JSON backups.
+- **Download Excel (.xlsx) by category** exports the entire current inventory locally in the browser: one worksheet per populated category, including all historical versions, only columns with at least one entered value in that category, and bold headers with otherwise plain-text cells. Category is represented by its worksheet name; empty categories are omitted. Long IDs, dates, and values beginning with `=` are kept as literal text. No external Excel library or data upload is needed.
 - GitHub API persistence for cross-device use, with browser-local drafts and safe detection of simultaneous conflicting edits.
 
 ## One-time deployment

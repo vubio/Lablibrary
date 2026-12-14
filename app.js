@@ -1,3 +1,5 @@
+import {exportCategoryWorkbook,XLSX_MIME} from './xlsx-export.js';
+
 import {
   REPOSITORY,DATA_PATH,DEFAULT_COLUMNS,AUTO_COLUMNS,emptyDatabase,normalizeDatabase,
   makeId,keyFor,recentFirst,groupItems,fieldOrder,fieldValueSuggestions,displayValue,formatTime,sortLibraryGroups,
@@ -795,6 +797,15 @@ function registerEvents(){
   $('backupBtn').addEventListener('click',()=>openModal('backupDialog'));
   $('exportJson').addEventListener('click',()=>download(`LabLibrary_backup_${new Date().toISOString().slice(0,10)}.json`,JSON.stringify(state.db,null,2),'application/json'));
   $('exportCsv').addEventListener('click',()=>download(`LabLibrary_${new Date().toISOString().slice(0,10)}.csv`,toCsv(state.db),'text/csv;charset=utf-8'));
+  $('exportXlsx').addEventListener('click',()=>{
+    try{
+      const bytes=exportCategoryWorkbook(state.db);
+      download(`LabLibrary_by_category_${new Date().toISOString().slice(0,10)}.xlsx`,bytes,XLSX_MIME);
+      toast('Excel workbook downloaded, with one worksheet per populated category.');
+    }catch(error){
+      toast('Excel export failed: '+error.message,true);
+    }
+  });
   $('importFile').addEventListener('change',event=>{if(event.target.files[0])importFile(event.target.files[0]);event.target.value='';});
   window.addEventListener('online',()=>{if(state.dirty&&state.token)syncNow();});
 }

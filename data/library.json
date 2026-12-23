@@ -992,6 +992,25 @@
       },
       "enteredAt": "2026-12-10T22:43:46.469Z",
       "updatedAt": "2026-12-10T22:44:23.284Z"
+    },
+    {
+      "id": "6707ed03-0d42-41b5-951b-f08504134a9e",
+      "name": "ThiolTracker™ Violet",
+      "category": "Fluorescent probe",
+      "gone": false,
+      "values": {
+        "catalogNumber": "T10095",
+        "vendor": "Thermo",
+        "storage": "Vu's box, -20° freezer",
+        "source": "Vu's order",
+        "stockConcentration": "1000X",
+        "lotNumber": "3499494",
+        "workingConcentration": "1X",
+        "received_yymmddyy": "261223",
+        "quantity": "3 vials"
+      },
+      "enteredAt": "2026-12-23T20:03:28.897Z",
+      "updatedAt": "2026-12-23T20:03:28.897Z"
     }
   ],
   "checkouts": [
